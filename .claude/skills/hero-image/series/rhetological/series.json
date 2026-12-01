@@ -1,0 +1,19 @@
+{
+  "name": "Rhetological fallacies",
+  "kicker": "RHETOLOGICAL FALLACIES",
+  "categories": {
+    "faulty-deduction": { "label": "Faulty deduction", "colour": "#CF6A2E" },
+    "on-the-attack": { "label": "On the attack", "colour": "#E0A63A" },
+    "manipulating-content": { "label": "Manipulating content", "colour": "#8EA597" },
+    "appeal": { "label": "Appeals to mind and emotion", "colour": "#7F9DB3" }
+  },
+  "fallacies": {
+    "false-dilemma": { "name": "False dilemma", "category": "faulty-deduction" },
+    "slippery-slope": { "name": "Slippery slope", "category": "faulty-deduction" },
+    "ad-hominem": { "name": "Ad hominem", "category": "on-the-attack" },
+    "straw-man": { "name": "Straw man", "category": "manipulating-content" }
+  },
+  "posts": [
+    { "number": 1, "post": "2026-06-18-rhetological-fallacies-business", "fallacy": "false-dilemma" }
+  ]
+}

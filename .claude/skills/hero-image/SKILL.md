@@ -1,6 +1,6 @@
 ---
 name: hero-image
-description: Write an image-generation prompt for a named blog post's hero image in one of the site's house styles, then wire the generated image into the post. Use when asked to create, generate, redo or restyle a hero image, hero banner, card image or social/OG image for a post in astro/src/content/blog.
+description: Write an image-generation prompt for a named blog post's hero image in one of the site's house styles, then wire the generated image into the post. Posts in a template series (the rhetological fallacies series) are rendered from an SVG template instead. Use when asked to create, generate, redo or restyle a hero image, hero banner, card image or social/OG image for a post in astro/src/content/blog.
 ---
 
 # Hero images
@@ -33,7 +33,21 @@ Accept a slug, filename, title or path. Find it under
 `astro/src/content/blog/`. If more than one matches, ask. If the post is in
 `astro/src/content/unpublished/`, that's fine — treat it the same.
 
-### 2. Check for a video first
+### 2. Check whether the post belongs to a template series
+
+Some series aren't prompted at all. They are rendered from a fixed SVG template
+so every post matches exactly. Today there is one:
+
+| Series | How to spot it | Style file |
+|---|---|---|
+| Rhetological fallacies | The post names and takes apart one logical fallacy or rhetorical move, usually as it shows up in business or office life. It is also listed in `series/rhetological/series.json`. | `styles/rhetological-swiss.md` |
+
+If the post is in one, read that style file and follow its workflow. That means
+picking the fallacy, drawing an icon if it's new, and running
+`scripts/series_hero.py`. Then skip steps 3–7 below: there is no prompt and
+nothing to generate.
+
+### 2a. Check for a video first
 
 If the post embeds a YouTube video (`<YouTubeEmbed youtubeId="..." />` in the
 body, or `youtubeId` in frontmatter for the video collection), **prefer a
@@ -90,6 +104,7 @@ Explicit instruction wins. Otherwise work down this table:
 
 | The post | Style |
 |---|---|
+| **Dissects a single logical fallacy or rhetorical move** — see step 2; it is rendered, not prompted | `rhetological-swiss` |
 | **Is about concurrency, threads, locks or tempus-fugit** — where the concurrency is the subject, not the setting | `concurrency-schematic` |
 | **Reports figures it measured** — two or three headline numbers you can quote straight out of it | `data-infographic` |
 | Categories contain `compliance`, `governance`, `controls-engineering`, `policy-as-code` | `bold-outline-cartoon` |

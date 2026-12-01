@@ -5,7 +5,7 @@ description: "The phrase 'I wish you would put as much energy into fixing the is
 pubDate: 2026-06-18
 categories: leadership culture communication
 keywords: "psychological safety, rhetological fallacies, logical fallacies, team culture, dissent, business communication, arguing, groupthink"
-heroImage: "/images/heroes/agile.jpg"
+heroImage: "/images/heroes/2026-06-18-rhetological-fallacies-business-hero.jpg"
 ---
 
 You know the phrase. You might have said it yourself, or had it said to you. It usually arrives in a reply-all email or a pointed Slack message after someone has pushed back on something:

@@ -15,6 +15,14 @@ Each file has the same shape so they're interchangeable in the prompt skeleton:
 | `Avoid` | Subjects that come out badly in this style. |
 | `Used by` | Posts already using it, so you can look at the result. |
 
+## Template series
+
+`rhetological-swiss.md` is a different kind of style file. Its heroes are
+rendered by `scripts/series_hero.py` from an SVG layout, an icon library and a
+registry under `series/rhetological/`. Nothing is pasted into a prompt. Use this
+route when a series needs every hero to be exactly the same apart from one swapped
+element. A generator can't hold that across posts.
+
 ## Adding a style
 
 Copy the shape of an existing file. A style earns its place when two or more

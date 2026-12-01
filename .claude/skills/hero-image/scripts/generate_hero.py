@@ -308,12 +308,18 @@ def run_all(args) -> None:
     if not prompts:
         fail(f"no prompts in {PROMPTS.relative_to(REPO)}")
 
+    series_posts = {p["post"] for reg in (REPO / ".claude/skills/hero-image/series").glob("*/series.json")
+                    for p in json.loads(reg.read_text())["posts"]}
+
     todo, skipped = [], []
     for path in prompts:
         try:
             post = find_post(path.stem)
         except SystemExit:
             skipped.append((path.stem, "no matching post"))
+            continue
+        if post.stem in series_posts:
+            skipped.append((path.stem, "template series — use series_hero.py"))
             continue
         if already_has_bespoke_hero(post) and not args.force:
             skipped.append((path.stem, "already has its own hero"))
