@@ -8,11 +8,11 @@ keywords: "psychological safety, rhetological fallacies, logical fallacies, team
 heroImage: "/images/heroes/agile.jpg"
 ---
 
-You know the phrase. You might have said it yourself, or had it said to you. It usually arrives in a reply-all email or a pointed Slack message after someone has pushed back on something:
+You may know the phrase. You might have said it yourself or been on the receiving end of it. It usually arrives in a reply-all email or a pointed Slack message after a detracted to-and-fro dialogue:
 
-> _"I wish you would put as much energy into fixing the issue as you do arguing against it."_
+> _"I wish you would put as much energy into fixing the issue as you do arguing it"_
 
-It sounds reasonable. But it falls apart quickly, and the damage is real.
+It sounds reasonable. But it falls apart quickly leaving real damage behind.
 
 ## What it's really saying
 
